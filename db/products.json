@@ -1,0 +1,13 @@
+[
+    {
+        "id" : "1",
+        "name" : "Iphone 17",
+        "Price" : "350$"
+    },
+
+    {
+        "id" : "2",
+        "name" : "Samsung S25",
+        "Price" : "300$"
+    }
+]
